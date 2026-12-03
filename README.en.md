@@ -127,6 +127,8 @@ npm run build
 npm run lint
 ```
 
+Run backend tests from `backend/` so pytest loads the local configuration and `app` package. Frontend checks require the `npm ci` step from Quick Start.
+
 </details>
 
 Report problems through [Issues](https://github.com/fuyuxiang/ontology/issues). For contributions, open a [pull request](https://github.com/fuyuxiang/ontology/pulls) with the behavior change and how you verified it.

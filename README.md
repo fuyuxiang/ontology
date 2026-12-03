@@ -127,6 +127,8 @@ npm run build
 npm run lint
 ```
 
+后端测试从 `backend/` 执行以加载该目录的 pytest 配置和 `app` 包。前端检查需要完成快速开始中的 `npm ci`。
+
 </details>
 
 欢迎通过 [Issues](https://github.com/fuyuxiang/ontology/issues) 反馈问题，也欢迎提交 [Pull Request](https://github.com/fuyuxiang/ontology/pulls)，说明行为变化和验证结果。
