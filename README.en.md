@@ -135,4 +135,4 @@ Report problems through [Issues](https://github.com/fuyuxiang/ontology/issues). 
 
 ## License
 
-Original code in this repository is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE), which permits noncommercial use under its terms. Contact the maintainers for separate permission before commercial use outside those terms. Third-party components retain their respective licenses. Rights previously granted under other licenses remain valid.
+Original project code is licensed under the [GNU Affero General Public License v3.0](LICENSE) (`AGPL-3.0-only`). Third-party components retain their respective licenses.
